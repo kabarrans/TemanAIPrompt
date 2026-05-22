@@ -59,6 +59,7 @@ export interface AppTranslation {
     apiKeyTutorialStep1: string;
     apiKeyTutorialStep2: string;
     apiKeyTutorialStep3: string;
+    apiKeyRequiredWarning: string;
     videoImagePromptTab: string;
     videoPromptTab: string;
   };
@@ -112,6 +113,7 @@ export const translations: Record<Language, AppTranslation> = {
       apiKeyTutorialStep1: "1. Open Google AI Studio",
       apiKeyTutorialStep2: "2. Click 'Create API Key'",
       apiKeyTutorialStep3: "3. Copy & paste it above",
+      apiKeyRequiredWarning: "⚠️ Note: To avoid query limits or errors, please enter your own Gemini API Key in the settings panel.",
       videoImagePromptTab: "Start-Frame Image Prompt",
       videoPromptTab: "Video Sequence Prompt"
     },
@@ -163,6 +165,7 @@ export const translations: Record<Language, AppTranslation> = {
       apiKeyTutorialStep1: "1. Buka Google AI Studio",
       apiKeyTutorialStep2: "2. Klik 'Create API Key'",
       apiKeyTutorialStep3: "3. Salin & tempel di atas",
+      apiKeyRequiredWarning: "⚠️ Peringatan: Anda WAJIB mengisi API Key Gemini Anda sendiri di menu pengaturan sebelah kiri agar aplikasi berjalan lancar dan terhindar dari batas limit kuota.",
       videoImagePromptTab: "Prompt Gambar Awal",
       videoPromptTab: "Prompt Sekuens Video"
     },

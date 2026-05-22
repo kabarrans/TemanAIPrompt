@@ -369,6 +369,27 @@ const App: React.FC = () => {
           {/* Main Content Area */}
           <main className="lg:col-span-9 space-y-8">
             
+            {/* API Key Missing Warning Alert */}
+            {!customApiKey && (
+              <motion.div
+                initial={{ opacity: 0, y: -20 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="p-5 bg-amber-500/10 border border-amber-500/20 text-slate-800 dark:text-amber-200 rounded-[2.5rem] flex items-start gap-4 shadow-sm"
+              >
+                <div className="p-3 bg-amber-500/20 rounded-2xl text-amber-600 shrink-0">
+                  <AlertCircle className="w-5 h-5 animate-pulse" />
+                </div>
+                <div>
+                  <p className="text-xs font-black uppercase tracking-wider text-amber-700 dark:text-amber-500 mb-1">
+                    API KEY GEMINI DIBUTUHKAN / REQUIRED
+                  </p>
+                  <p className="text-xs font-bold leading-relaxed opacity-90">
+                    {t.labels.apiKeyRequiredWarning}
+                  </p>
+                </div>
+              </motion.div>
+            )}
+            
             {/* Mode Switcher & Upload */}
             <section className="space-y-6">
               <div className="flex gap-4">
@@ -538,8 +559,8 @@ const App: React.FC = () => {
                     )}
                   </div>
 
-                  <div className="glass-card rounded-[3rem] p-8 relative group">
-                    <div className="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity">
+                   <div className="glass-card rounded-[3rem] p-8 relative group pt-16 md:pt-8">
+                    <div className="absolute top-4 right-4 z-20 md:top-6 md:right-6 opacity-100 transition-all">
                       <CopyButton 
                         text={
                           activeFormat === OutputFormat.JSON

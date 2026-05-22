@@ -19,7 +19,7 @@ STRICT OUTPUT FORMAT:
 You MUST provide the response in exactly three parts, separated by "|||SEP|||". Do not write any other headers or prose outside of this structure.
 
 Part 1: The IMAGE generation prompt (to create the starting frame image of the video).
-Part 2: The VIDEO generation prompt. This MUST be a masterclass prompt for video generators (like Sora, Runaway Gen-3, Luma, Kling) that explicitly provides a structured second-by-second chronicle of events (e.g., "[0s - 1s]: ...", "[1s - 2s]: ...") detailing focal shifts, specific scale movements, physics, speeds, transitions, actions, and environmental atmospheric changes matching the uploaded video.
+Part 2: The VIDEO & SOUND generation prompt. This MUST be a masterclass prompt for video generators (like Sora, Runaway Gen-3, Luma, Kling) that explicitly provides a structured second-by-second chronicle of events (e.g., "[0s - 1s]: ...", "[1s - 2s]: ...") detailing focal shifts, specific scale movements, physics, speeds, transitions, actions, and environmental atmospheric changes matching the uploaded video. Underneath the video timeline, you MUST add an explicit section titled "**SOUND/AUDIO DESIGN PROMPT**" designed for AI sound generator engines (like ElevenLabs SFX, Suno, Udio) describing relevant environmental sound effects, background hums, synchronous movement noises, audio transitions, and background score characteristics to sync beautifully with the video actions.
 Part 3: A raw JSON object with keys:
 {
   "image_starting_prompt": "Prompt for reproducing the first frame image",
